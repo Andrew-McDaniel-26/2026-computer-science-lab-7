@@ -243,6 +243,8 @@ void BattleshipGame::play()
             {
                 cout << "\n--- Your Ship Board ---\n";
                 userShipGrid.display();
+                cout << "\n --- your Guess Board ---\n";
+                userGuessGrid.display();
             }
             else if (choice == 3) 
             {
